@@ -1,0 +1,17 @@
+C:\Users\usuario\Downloads\DesafioBanco\bin\Debug\net8.0-windows\DesafioBanco.exe
+C:\Users\usuario\Downloads\DesafioBanco\bin\Debug\net8.0-windows\DesafioBanco.deps.json
+C:\Users\usuario\Downloads\DesafioBanco\bin\Debug\net8.0-windows\DesafioBanco.runtimeconfig.json
+C:\Users\usuario\Downloads\DesafioBanco\bin\Debug\net8.0-windows\DesafioBanco.dll
+C:\Users\usuario\Downloads\DesafioBanco\bin\Debug\net8.0-windows\DesafioBanco.pdb
+C:\Users\usuario\Downloads\DesafioBanco\obj\Debug\net8.0-windows\DesafioBanco.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\usuario\Downloads\DesafioBanco\obj\Debug\net8.0-windows\DesafioBanco.AssemblyInfoInputs.cache
+C:\Users\usuario\Downloads\DesafioBanco\obj\Debug\net8.0-windows\DesafioBanco.AssemblyInfo.cs
+C:\Users\usuario\Downloads\DesafioBanco\obj\Debug\net8.0-windows\DesafioBanco.csproj.CoreCompileInputs.cache
+C:\Users\usuario\Downloads\DesafioBanco\obj\Debug\net8.0-windows\DesafioBanco.dll
+C:\Users\usuario\Downloads\DesafioBanco\obj\Debug\net8.0-windows\refint\DesafioBanco.dll
+C:\Users\usuario\Downloads\DesafioBanco\obj\Debug\net8.0-windows\DesafioBanco.pdb
+C:\Users\usuario\Downloads\DesafioBanco\obj\Debug\net8.0-windows\DesafioBanco.genruntimeconfig.cache
+C:\Users\usuario\Downloads\DesafioBanco\obj\Debug\net8.0-windows\ref\DesafioBanco.dll
+C:\Users\usuario\Downloads\DesafioBanco\obj\Debug\net8.0-windows\DesafioBanco.Form1.resources
+C:\Users\usuario\Downloads\DesafioBanco\obj\Debug\net8.0-windows\DesafioBanco.FormNuevoCliente.resources
+C:\Users\usuario\Downloads\DesafioBanco\obj\Debug\net8.0-windows\DesafioBanco.csproj.GenerateResource.cache

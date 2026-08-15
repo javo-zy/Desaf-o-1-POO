@@ -1,0 +1,43 @@
+DESAFÍO PRÁCTICO 1 - POO104
+============================
+
+CÓMO USAR ESTE PROYECTO EN VISUAL STUDIO
+-----------------------------------------
+1. Abre Visual Studio.
+2. Crea un proyecto nuevo: "Aplicación de Windows Forms (.NET)" en C#.
+   - Nómbralo <tu_carnet>_desafio01 (ej: AB123456_desafio01).
+3. Cierra Visual Studio (o el proyecto).
+4. Copia estos 4 archivos DENTRO de la carpeta del proyecto que Visual Studio creó,
+   reemplazando los que ya existan:
+      - Cliente.cs        (archivo NUEVO, cópialo tal cual)
+      - Form1.cs           (reemplaza el que trae por defecto)
+      - Form1.Designer.cs  (reemplaza el que trae por defecto)
+      - Program.cs         (reemplaza el que trae por defecto)
+5. Vuelve a abrir el proyecto en Visual Studio.
+   - Si Cliente.cs no aparece en el "Explorador de soluciones", clic derecho
+     en el proyecto -> Agregar -> Elemento existente... y selecciónalo.
+6. Presiona F5 para ejecutar.
+
+QUÉ HACE EL PROGRAMA
+---------------------
+- Muestra una tabla (DataGridView) con 3 clientes de ejemplo (Nombre, Dirección,
+  Teléfono, Correo, N° Cuenta, Saldo).
+- Seleccionas un cliente en la tabla, escribes un monto y presionas "Depositar":
+    * El saldo del cliente aumenta.
+    * Si el depósito es mayor a $500.00, se suma automáticamente un bono de
+      $0.10 por cada $10.00 depositados.
+- Botón "Ver estado de cuenta del cliente seleccionado": muestra toda la
+  información del cliente (nombre, dirección, teléfono, correo, cuenta, saldo).
+
+PARA LA ENTREGA
+-----------------
+Recuerda que el enunciado pide un documento con capturas de pantalla del
+funcionamiento (tabla de clientes, un depósito con bono, un depósito sin bono,
+y el estado de cuenta), comprimido junto con el proyecto.
+
+SUGERENCIAS PARA GANAR PUNTOS EXTRA (creatividad/diseño - 10%)
+------------------------------------------------------------------
+- Cambia colores del formulario (BackColor) o agrega el logo de la UDB como
+  ícono del formulario (propiedad "Icon" de Form1).
+- Agrega una barra de estado (StatusStrip) con la fecha/hora.
+- Agrega validación visual (borde rojo) si el monto ingresado no es válido.
